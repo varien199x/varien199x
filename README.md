@@ -24,15 +24,8 @@
 | PROJECT | WORK | STATUS |
 |:--|:--|:--|
 | [**COCOON**](https://github.com/varien199x/COCOON) | Zero-VPN post-quantum E2EE messenger with direct WebRTC P2P, zero-server Browser Mesh, TEE relay attestation, and 230B LoRa/Meshtastic bridge. | PUBLIC · LIVE DEMO |
-| [**ddil-pqc**](https://github.com/varien199x/ddil-pqc) | Rust post-quantum (`ML-KEM-1024` / `ML-DSA-87`) transport chaos harness, TLS 1.3 `ClientHello` PQC dissector, and constrained-MTU link benchmarker. | PUBLIC REPOSITORY |
-| [**airgap-attest**](https://github.com/varien199x/airgap-attest) | Offline post-quantum signing & verification engine (`ML-DSA-87`, stateful RFC 8554 `LMS`, streaming SHA-384 Merkle trees) for `.safetensors`/`.gguf` models and firmware. | PUBLIC REPOSITORY |
-| [**AI-Render**](https://github.com/varien199x/ai-render) | Adversarial AI red-teaming & evaluation workbench with D3 attack-surface graph and `ML-DSA-87` signed JSON/SARIF attestations. | PUBLIC REPOSITORY |
-| [**rt**](https://github.com/varien199x/rt) | Minimal Rust local inference & sandboxed Bash agent runtime (`5.27 MiB` binaries) with 980-run cross-model benchmarks. | PUBLIC REPOSITORY |
-| [**cuvuln**](https://github.com/varien199x/cuvuln) | Responsible security disclosure: commanding Claude Computer Use to reveal PII and delete files (patched). | PUBLIC DISCLOSURE |
-| [**toks-windows-benchmark**](https://github.com/varien199x/toks-windows-benchmark) | Audited native Windows CPU tokenizer benchmark comparing `toks` and Hugging Face tokenizers with reproducible receipts. | PUBLIC REPOSITORY |
-| **The Chiral Library** | 3D Neuron Observatory & mechanistic interpretability workbench. Public repository forthcoming. | COMING SOON |
-| **Linux Anything** | Public repository forthcoming. | COMING SOON |
 | [**Vanadiel Unlocked**](https://github.com/varien199x/vanadielunlocked) | Final Fantasy XI as a solo open-world JRPG, with adjustable difficulty, Trust companions, Jobs, and `ML-DSA-87` signed manifests. | PUBLIC REPOSITORY |
+| **The Chiral Library** | 3D Neuron Observatory & mechanistic interpretability workbench. Public repository forthcoming. | COMING SOON |
 | [**Grok the Block**](https://github.com/varien199x/groktheblock) | Local-run market-forensics and unusual-activity analysis across public financial instruments with evidence-backed flags. | RESEARCH PREVIEW |
 
 ## 03 // GITHUB TELEMETRY
