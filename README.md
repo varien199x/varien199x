@@ -2,7 +2,7 @@
   <img src="assets/banner.jpg" width="100%" alt="ANTIMEME SYSTEMWORKS. Creative Utilities Division. Nullpoint / Overstructure.">
 </p>
 
-<p align="center">Forensics engineer working across cybersecurity, encryption, and creative RLHF. <br> Lifelong student of music theory and art theory. Engineering informed by art, art informed by engineering.
+<p align="center">Open-source encryption, post-quantum cryptography, digital forensics, and creative RLHF. <br> Lifelong student of music theory and art theory. Engineering informed by art, art informed by engineering.
 </p>
 
 <p align="center">
@@ -14,23 +14,28 @@
   <a href="https://pirateface.co/varien"><img src="https://img.shields.io/badge/Pirateface-faf905?style=flat-square" alt="Pirateface" height="24"></a>
 </p>
 
-## 01 // SELECTED PROJECTS
+## 01 // FEATURED — COCOON
+
+> [**COCOON**](https://github.com/varien199x/COCOON) · [**Try Live in Browser (Zero Install)**](https://varien199x.github.io/COCOON/)  
+> Zero-VPN, zero-account, open-source post-quantum E2EE messenger. Hybrid `X25519 + ML-KEM-1024` (FIPS 203), `ML-DSA-87` (FIPS 204), `HKDF-SHA-384` per-message ratchet, `XChaCha20-Poly1305`, direct WebRTC P2P, blind TEE-attested relay, zero-server Browser Mesh, and 230-byte LoRa/Meshtastic USB radio transport. One-command self-host: `npm start` or `docker compose up`.
+
+## 02 // OPEN-SOURCE ENCRYPTION & RESEARCH
 
 | PROJECT | WORK | STATUS |
 |:--|:--|:--|
-| [**ddil-pqc**](https://github.com/varien199x/ddil-pqc) | Rust CNSA 2.0 (`ML-KEM-1024` / `ML-DSA-87`) transport chaos harness, TLS 1.3 ClientHello PQC dissector, and contested DDIL link benchmarker. | PUBLIC REPOSITORY |
-| [**airgap-attest**](https://github.com/varien199x/airgap-attest) | Air-gapped CNSA 2.0 signing & verification engine (`ML-DSA-87`, stateful RFC 8554 `LMS`, streaming SHA-384 Merkle trees) for `.safetensors`/`.gguf` models and firmware. | PUBLIC REPOSITORY |
-| [**COCOON**](https://github.com/varien199x/COCOON) | Post-quantum hybrid E2E messenger (`X25519 + ML-KEM-1024`, `ML-DSA-87` relay auth, HKDF-SHA-384 ratchet, XChaCha20-Poly1305, RAM-only vault). | PUBLIC REPOSITORY |
-| [**Black Mesa**](https://github.com/varien199x/black-mesa) | Exposed infrastructure and live CISA KEV + NVD CVE operational triage built on Palantir Foundry + OSDK. | PUBLIC REPOSITORY |
-| [**AI-Render**](https://github.com/varien199x/ai-render) | Adversarial AI red-teaming & evaluation workbench with D3 attack-surface graph and CNSA 2.0 `ML-DSA-87` signed JSON/SARIF attestations. | PUBLIC REPOSITORY |
+| [**COCOON**](https://github.com/varien199x/COCOON) | Zero-VPN post-quantum E2EE messenger with direct WebRTC P2P, zero-server Browser Mesh, TEE relay attestation, and 230B LoRa/Meshtastic bridge. | PUBLIC · LIVE DEMO |
+| [**ddil-pqc**](https://github.com/varien199x/ddil-pqc) | Rust post-quantum (`ML-KEM-1024` / `ML-DSA-87`) transport chaos harness, TLS 1.3 `ClientHello` PQC dissector, and constrained-MTU link benchmarker. | PUBLIC REPOSITORY |
+| [**airgap-attest**](https://github.com/varien199x/airgap-attest) | Offline post-quantum signing & verification engine (`ML-DSA-87`, stateful RFC 8554 `LMS`, streaming SHA-384 Merkle trees) for `.safetensors`/`.gguf` models and firmware. | PUBLIC REPOSITORY |
+| [**AI-Render**](https://github.com/varien199x/ai-render) | Adversarial AI red-teaming & evaluation workbench with D3 attack-surface graph and `ML-DSA-87` signed JSON/SARIF attestations. | PUBLIC REPOSITORY |
 | [**rt**](https://github.com/varien199x/rt) | Minimal Rust local inference & sandboxed Bash agent runtime (`5.27 MiB` binaries) with 980-run cross-model benchmarks. | PUBLIC REPOSITORY |
 | [**cuvuln**](https://github.com/varien199x/cuvuln) | Responsible security disclosure: commanding Claude Computer Use to reveal PII and delete files (patched). | PUBLIC DISCLOSURE |
+| [**toks-windows-benchmark**](https://github.com/varien199x/toks-windows-benchmark) | Audited native Windows CPU tokenizer benchmark comparing `toks` and Hugging Face tokenizers with reproducible receipts. | PUBLIC REPOSITORY |
 | **The Chiral Library** | 3D Neuron Observatory & mechanistic interpretability workbench. Public repository forthcoming. | COMING SOON |
 | **Linux Anything** | Public repository forthcoming. | COMING SOON |
-| [**Grok the Block**](https://github.com/varien199x/groktheblock) | Collects market data and watches for unusual moves across bonds, forex, crypto, and collectibles. Experimental CS2 skin coverage; Pokémon cards planned. Monitoring runs locally when started. | RESEARCH PREVIEW |
-| [**Vanadiel Unlocked**](https://github.com/varien199x/vanadielunlocked) | Final Fantasy XI as a solo open-world JRPG, with adjustable difficulty, Trust companions, Jobs, and custom rules. | PUBLIC REPOSITORY |
+| [**Vanadiel Unlocked**](https://github.com/varien199x/vanadielunlocked) | Final Fantasy XI as a solo open-world JRPG, with adjustable difficulty, Trust companions, Jobs, and `ML-DSA-87` signed manifests. | PUBLIC REPOSITORY |
+| [**Grok the Block**](https://github.com/varien199x/groktheblock) | Local-run market-forensics and unusual-activity analysis across public financial instruments with evidence-backed flags. | RESEARCH PREVIEW |
 
-## 02 // GITHUB TELEMETRY
+## 03 // GITHUB TELEMETRY
 
 <a href="https://github.com/varien199x?tab=overview">
   <picture>
@@ -39,4 +44,4 @@
   </picture>
 </a>
 
-<sub>ANTIMEME SYSTEMWORKS // CREATIVE UTILITIES DIVISION<br>AM-GH-2026 // V1.1_BUILD</sub>
+<sub>ANTIMEME SYSTEMWORKS // CREATIVE UTILITIES DIVISION<br>AM-GH-2026 // V1.2_BUILD</sub>
