@@ -17,13 +17,13 @@
 ## 01 // FEATURED — COCOON
 
 > [**COCOON**](https://github.com/varien199x/COCOON) · [**Try Live in Browser (Zero Install)**](https://varien199x.github.io/COCOON/)  
-> Zero-VPN, zero-account, open-source post-quantum E2EE messenger. Hybrid `X25519 + ML-KEM-1024` (FIPS 203), `ML-DSA-87` (FIPS 204), `HKDF-SHA-384` per-message ratchet, `XChaCha20-Poly1305`, direct WebRTC P2P, blind TEE-attested relay, zero-server Browser Mesh, and 230-byte LoRa/Meshtastic USB radio transport. One-command self-host: `npm start` or `docker compose up`.
+> 2.1 MB portable, zero-account, post-quantum disposable chatrooms and encrypted file drops in Rust + WebAssembly. Hybrid `X25519 + ML-KEM-1024` (FIPS 203), `ML-DSA-87` (FIPS 204), `XChaCha20-Poly1305`, encrypted room metadata (`SealedRoomCommit`), ProVerif-checked protocol, single-binary content-blind Rust relay, and offline Argon2id-encrypted `.cocoon` archives.
 
 ## 02 // OPEN-SOURCE ENCRYPTION & RESEARCH
 
 | PROJECT | WORK | STATUS |
 |:--|:--|:--|
-| [**COCOON**](https://github.com/varien199x/COCOON) | Zero-VPN post-quantum E2EE messenger with direct WebRTC P2P, zero-server Browser Mesh, TEE relay attestation, and 230B LoRa/Meshtastic bridge. | PUBLIC · LIVE DEMO |
+| [**COCOON**](https://github.com/varien199x/COCOON) | 2.1 MB portable post-quantum disposable chatrooms & streaming encrypted file drops in Rust + WASM (`X25519 + ML-KEM-1024`, `ML-DSA-87`, offline `.cocoon` archives). | PUBLIC · LIVE DEMO |
 | [**Vanadiel Unlocked**](https://github.com/varien199x/vanadielunlocked) | Final Fantasy XI as a solo open-world JRPG, with adjustable difficulty, Trust companions, Jobs, and `ML-DSA-87` signed manifests. | PUBLIC REPOSITORY |
 | **The Chiral Library** | 3D Neuron Observatory & mechanistic interpretability workbench. Public repository forthcoming. | COMING SOON |
 | [**Grok the Block**](https://github.com/varien199x/groktheblock) | Local-run market-forensics and unusual-activity analysis across public financial instruments with evidence-backed flags. | RESEARCH PREVIEW |
